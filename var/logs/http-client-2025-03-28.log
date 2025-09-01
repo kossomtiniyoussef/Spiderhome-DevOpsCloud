@@ -1,0 +1,1 @@
+[2025-03-28 10:00:02] supla_http_client.NOTICE: HTTP Request with error response {"address":"https://autodiscover.supla.org/esp-updates","method":"GET","payload":null,"responseStatus":403,"response":"'{\"error\":\"Forbidden.\"}'"} []

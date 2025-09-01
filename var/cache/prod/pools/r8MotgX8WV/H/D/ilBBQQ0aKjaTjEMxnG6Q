@@ -1,0 +1,96 @@
+<?php //SuplaBundle_Entity_Main_Location
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Symfony\\Component\\Serializer\\Mapping\\ClassMetadata'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Serializer\\Mapping\\ClassMetadata')),
+        clone ($p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata')),
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+    ],
+    null,
+    [
+        'stdClass' => [
+            'name' => [
+                'SuplaBundle\\Entity\\Main\\Location',
+                'id',
+                'password',
+                'caption',
+                'enabled',
+                'user',
+                'accessIds',
+                'ioDevices',
+                'channelGroups',
+                'scenes',
+                'channels',
+                'ioDevices_ol',
+                'relationsCount',
+                'ioDevicesByOriginalLocation',
+            ],
+            'attributesMetadata' => [
+                [
+                    'id' => $o[1],
+                    'password' => $o[2],
+                    'caption' => $o[3],
+                    'enabled' => $o[4],
+                    'user' => $o[5],
+                    'accessIds' => $o[6],
+                    'ioDevices' => $o[7],
+                    'channelGroups' => $o[8],
+                    'scenes' => $o[9],
+                    'channels' => $o[10],
+                    'ioDevices_ol' => $o[11],
+                    'relationsCount' => $o[12],
+                    'ioDevicesByOriginalLocation' => $o[13],
+                ],
+            ],
+            'groups' => [
+                1 => [
+                    'basic',
+                ],
+                [
+                    'password',
+                ],
+                [
+                    'basic',
+                ],
+                [
+                    'basic',
+                ],
+                6 => [
+                    'location.accessids',
+                ],
+                [
+                    'location.iodevices',
+                ],
+                [
+                    'location.channelGroups',
+                ],
+                [
+                    'scenes',
+                ],
+                [
+                    'location.channels',
+                ],
+            ],
+            'maxDepth' => [
+                6 => 1,
+                1,
+                1,
+                1,
+                1,
+            ],
+        ],
+    ],
+    $o[0],
+    []
+); }];

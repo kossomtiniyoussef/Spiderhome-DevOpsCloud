@@ -1,0 +1,100 @@
+<?php //SuplaBundle_Entity_Main_AccessID
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Symfony\\Component\\Serializer\\Mapping\\ClassMetadata'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Serializer\\Mapping\\ClassMetadata')),
+        clone ($p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata')),
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+        clone $p['Symfony\\Component\\Serializer\\Mapping\\AttributeMetadata'],
+    ],
+    null,
+    [
+        'stdClass' => [
+            'name' => [
+                'SuplaBundle\\Entity\\Main\\AccessID',
+                'id',
+                'password',
+                'caption',
+                'enabled',
+                'user',
+                'locations',
+                'pushNotifications',
+                'clientApps',
+                'activeFrom',
+                'activeTo',
+                'activeHours',
+                'activeNow',
+                'relationsCount',
+            ],
+            'attributesMetadata' => [
+                [
+                    'id' => $o[1],
+                    'password' => $o[2],
+                    'caption' => $o[3],
+                    'enabled' => $o[4],
+                    'user' => $o[5],
+                    'locations' => $o[6],
+                    'pushNotifications' => $o[7],
+                    'clientApps' => $o[8],
+                    'activeFrom' => $o[9],
+                    'activeTo' => $o[10],
+                    'activeHours' => $o[11],
+                    'activeNow' => $o[12],
+                    'relationsCount' => $o[13],
+                ],
+            ],
+            'groups' => [
+                1 => [
+                    'basic',
+                ],
+                [
+                    'password',
+                ],
+                [
+                    'basic',
+                ],
+                [
+                    'basic',
+                ],
+                6 => [
+                    'accessId.locations',
+                ],
+                [
+                    'accessId.notifications',
+                ],
+                [
+                    'accessId.clientApps',
+                ],
+                [
+                    'basic',
+                ],
+                [
+                    'basic',
+                ],
+                [
+                    'basic',
+                ],
+                [
+                    'accessId.activeNow',
+                ],
+            ],
+            'maxDepth' => [
+                6 => 1,
+                1,
+                1,
+            ],
+        ],
+    ],
+    $o[0],
+    []
+); }];

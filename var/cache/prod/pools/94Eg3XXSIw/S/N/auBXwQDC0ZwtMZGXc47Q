@@ -1,0 +1,3 @@
+<?php //SuplaBundle%255CController%255CExecuteDirectLinkController%2523determineResponseType
+
+return [PHP_INT_MAX, []];

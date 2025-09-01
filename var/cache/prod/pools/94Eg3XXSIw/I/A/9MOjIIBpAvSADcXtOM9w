@@ -1,0 +1,63 @@
+<?php //SuplaBundle%255CEntity%255CMain%255CScheduledExecution
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Mapping\\Entity'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Entity')),
+        clone ($p['Doctrine\\ORM\\Mapping\\Table'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Table')),
+        clone ($p['Doctrine\\ORM\\Mapping\\Index'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Index')),
+        clone $p['Doctrine\\ORM\\Mapping\\Index'],
+        clone $p['Doctrine\\ORM\\Mapping\\Index'],
+        clone $p['Doctrine\\ORM\\Mapping\\Index'],
+        clone $p['Doctrine\\ORM\\Mapping\\Index'],
+        clone $p['Doctrine\\ORM\\Mapping\\Index'],
+    ],
+    null,
+    [
+        'stdClass' => [
+            'name' => [
+                1 => 'supla_scheduled_executions',
+                'result_idx',
+                'result_timestamp_idx',
+                'planned_timestamp_idx',
+                'retry_timestamp_idx',
+                'fetched_timestamp_idx',
+                'consumed_idx',
+            ],
+            'indexes' => [
+                1 => [
+                    $o[2],
+                    $o[3],
+                    $o[4],
+                    $o[5],
+                    $o[6],
+                    $o[7],
+                ],
+            ],
+            'columns' => [
+                2 => [
+                    'result',
+                ],
+                [
+                    'result_timestamp',
+                ],
+                [
+                    'planned_timestamp',
+                ],
+                [
+                    'retry_timestamp',
+                ],
+                [
+                    'fetched_timestamp',
+                ],
+                [
+                    'consumed',
+                ],
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[1],
+    ],
+    []
+); }];

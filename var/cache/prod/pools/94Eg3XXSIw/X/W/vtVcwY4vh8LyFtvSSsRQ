@@ -1,0 +1,43 @@
+<?php //SuplaBundle%255CEntity%255CMain%255COAuth%255CRefreshToken
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Mapping\\Entity'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Entity')),
+        clone ($p['Doctrine\\ORM\\Mapping\\Table'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Table')),
+        clone ($p['Doctrine\\ORM\\Mapping\\AttributeOverrides'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\AttributeOverrides')),
+        clone ($p['Doctrine\\ORM\\Mapping\\AttributeOverride'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\AttributeOverride')),
+        clone ($p['Doctrine\\ORM\\Mapping\\Column'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Column')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            'name' => [
+                1 => 'supla_oauth_refresh_tokens',
+                3 => 'scope',
+            ],
+            'overrides' => [
+                2 => [
+                    $o[3],
+                ],
+            ],
+            'column' => [
+                3 => $o[4],
+            ],
+            'length' => [
+                4 => 2000,
+            ],
+            'precision' => [
+                4 => null,
+            ],
+            'scale' => [
+                4 => null,
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[1],
+        $o[2],
+    ],
+    []
+); }];

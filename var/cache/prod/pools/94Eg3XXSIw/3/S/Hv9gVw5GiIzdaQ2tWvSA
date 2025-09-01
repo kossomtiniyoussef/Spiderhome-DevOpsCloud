@@ -1,0 +1,36 @@
+<?php //SuplaBundle%255CController%255CApi%255CUserController%2523resendActivationEmailAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['FOS\\RestBundle\\Controller\\Annotations\\Post'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Post')),
+        clone ($p['FOS\\RestBundle\\Controller\\Annotations\\Patch'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Patch')),
+        clone ($p['SuplaBundle\\EventListener\\UnavailableInMaintenance'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('SuplaBundle\\EventListener\\UnavailableInMaintenance')),
+    ],
+    null,
+    [
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                '/register-resend',
+                '/register-resend',
+            ],
+            'name' => [
+                'resend_activation_email_post',
+                'resend_activation_email_patch',
+            ],
+            'methods' => [
+                [
+                    'POST',
+                ],
+                [
+                    'PATCH',
+                ],
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[1],
+        $o[2],
+    ],
+    []
+); }];

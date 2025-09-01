@@ -1,0 +1,59 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: supla-cloud
+spec:
+  selector:
+    matchLabels:
+      app: supla-cloud
+  template:
+    metadata:
+      labels:
+        app: supla-cloud
+    spec:
+      containers:
+      - name: supla-cloud
+        image: supla-cloud:latest
+        imagePullPolicy: IfNotPresent
+        envFrom:
+        - configMapRef:
+            name: supla-env
+        ports:
+        - containerPort: 80
+        - containerPort: 443
+        volumeMounts:
+        - name: cloud-local
+          mountPath: /var/www/cloud/var/local
+        - name: cloud-logs
+          mountPath: /var/www/cloud/var/logs
+        - name: ssl-cloud
+          mountPath: /etc/apache2/ssl
+      volumes:
+      - name: cloud-local
+        persistentVolumeClaim:
+          claimName: cloud-local-pvc
+      - name: cloud-logs
+        persistentVolumeClaim:
+          claimName: cloud-logs-pvc
+      - name: ssl-cloud
+        hostPath:
+          path: /ssl/cloud
+          type: Directory
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: supla-cloud
+spec:
+  type: NodePort
+  ports:
+    - name: http
+      port: 80
+      targetPort: 80
+      nodePort: 30081
+    - name: https
+      port: 443
+      targetPort: 443
+      nodePort: 30444
+  selector:
+    app: supla-cloud

@@ -1,0 +1,206 @@
+<?php //SuplaBundle%255CController%255CApi%255CScenesController%2523getScenesAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['OpenApi\\Annotations\\Get'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Get')),
+        clone ($p['OpenApi\\Context'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Context')),
+        clone ($p['OpenApi\\Loggers\\DefaultLogger'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Loggers\\DefaultLogger')),
+        clone ($p['OpenApi\\Annotations\\Parameter'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Parameter')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Schema'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Schema')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Items'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Items')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Parameter'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Schema'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Response'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Response')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\JsonContent'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\JsonContent')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Items'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['FOS\\RestBundle\\Controller\\Annotations\\Get'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Get')),
+        clone ($p['Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            '_context' => [
+                $o[1],
+                3 => $o[4],
+                6 => $o[7],
+                9 => $o[10],
+                12 => $o[13],
+                15 => $o[16],
+                18 => $o[19],
+                21 => $o[22],
+                24 => $o[25],
+            ],
+            'path' => [
+                '/scenes',
+            ],
+            'tags' => [
+                [
+                    'Scenes',
+                ],
+            ],
+            'summary' => [
+                'Get Scenes',
+            ],
+            'operationId' => [
+                'getScenes',
+            ],
+            'parameters' => [
+                [
+                    $o[3],
+                    $o[12],
+                ],
+            ],
+            'responses' => [
+                [
+                    $o[18],
+                ],
+            ],
+            'generated' => [
+                1 => true,
+                4 => true,
+                7 => true,
+                10 => true,
+                13 => true,
+                16 => true,
+                19 => true,
+                22 => true,
+                25 => true,
+            ],
+            'logger' => [
+                1 => $o[2],
+                4 => $o[5],
+                7 => $o[8],
+                10 => $o[11],
+                13 => $o[14],
+                16 => $o[17],
+                19 => $o[20],
+                22 => $o[23],
+                25 => $o[26],
+            ],
+            'annotations' => [
+                1 => [
+                    $o[0],
+                ],
+                4 => [
+                    $o[3],
+                ],
+                7 => [
+                    $o[6],
+                ],
+                10 => [
+                    $o[9],
+                ],
+                13 => [
+                    $o[12],
+                ],
+                16 => [
+                    $o[15],
+                ],
+                19 => [
+                    $o[18],
+                ],
+                22 => [
+                    $o[21],
+                ],
+                25 => [
+                    $o[24],
+                ],
+            ],
+            'name' => [
+                3 => 'include',
+                12 => 'forIntegration',
+            ],
+            'in' => [
+                3 => 'query',
+                12 => 'query',
+            ],
+            'description' => [
+                3 => 'List of extra fields to include in the response.',
+                12 => 'Select an integration that the scenes should be returned for.',
+                18 => 'Success',
+            ],
+            'required' => [
+                3 => false,
+                12 => false,
+            ],
+            'explode' => [
+                3 => false,
+            ],
+            'schema' => [
+                3 => $o[6],
+                12 => $o[15],
+            ],
+            'type' => [
+                6 => 'array',
+                9 => 'string',
+                15 => 'string',
+                21 => 'array',
+            ],
+            'items' => [
+                6 => $o[9],
+                21 => $o[24],
+            ],
+            'enum' => [
+                9 => [
+                    'location',
+                    'state',
+                ],
+                15 => [
+                    'google-home',
+                    'alexa',
+                ],
+            ],
+            '_unmerged' => [
+                18 => [
+                    $o[21],
+                ],
+            ],
+            'response' => [
+                18 => '200',
+            ],
+            'ref' => [
+                24 => '#/components/schemas/Scene',
+            ],
+        ],
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                27 => '/scenes',
+            ],
+            'name' => [
+                27 => 'scenes_list',
+            ],
+            'methods' => [
+                27 => [
+                    'GET',
+                ],
+            ],
+        ],
+        'Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security' => [
+            'expression' => [
+                28 => 'is_granted(\'ROLE_SCENES_R\')',
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[27],
+        $o[28],
+    ],
+    []
+); }];

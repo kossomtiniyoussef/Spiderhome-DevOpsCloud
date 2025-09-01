@@ -1,0 +1,74 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @Supla/Help/es/iodevicehelp.html.twig */
+class __TwigTemplate_64c7307ca0146746659ce6619c24e5a2 extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<h1>Dispositivos de Entrada/Salida</h1>
+
+<p><strong>Los dispositivos de Entrada/Salida</strong> permiten controlar y observar el equipamiento de tu casa u oficina. Los dispositivos se basan en plataformas populares y de acceso común tales como Raspberry PI, Arduino o ESP8266. Cada dispositivo cuenta con los así llamados canales cuyo número y uso dependen de la configuración del equipo. Cada canal puede tener función de „Entrada” o „Salida” y tiene un „Tipo” determinado. <br /><br />
+<strong>Entrada</strong> – el canal puede descargar datos, p.e. leer temperatura, comprobar el estado del contador<br />
+<strong>Salida</strong> – el canal permite el mando<br />
+<strong>Tipo</strong> – determina el tipo de componentes ejecutivos, p.e. Relé, Termómetro<br />
+<br /><br />
+El tipo del canal determina también el alcance de las funciones disponibles, p.e. Canal tipo „Relé” puede tener la función de „Apertura del portillo”, „Apertura de la puerta” etc. Puedes configurar cada canal en función de tus necesidades o desactivarlo. El tipo de las funciones seleccionadas afecta automáticamente al tipo de las funciones disponibles desde aplicaciones de cliente instaladas en smartphones o tablets. <br/><br />La desconexión del dispositivo ocasionará automáticamente que oculten todas las funciones prestadas por este dispositivo en todas las aplicaciones de cliente. La activación del dispositivo ocasionará que las funciones prestadas por este dispositivo vuelvan a aparecer. <br /><br />El estado del dispositivo determina si el dispositivo actualmente está conectado al servidor y la fecha de la última conexión determina el momento en el que se estableció dicha conexión. <br /><br />Cada de las funciones cuenta con un título por defecto, p.e. „Persiana”, „Puerta”. Se puede cambiar el título para determinar con exactitud el objetivo de la función, p.e. „Persiana del balcón”, „Puerta de entrada”. Puedes modificar los títulos en las características de cada canal. Para volver al título por defecto, deja el campo del título vacío.<br /><br />
+Para conectar el dispositivo de entrada/salida al sistema, conviene introducir en los ajustes el identificador de localización y la contraseña. Tras establecer la conexión y llevar a cabo una autorización correcta, el dispositivo aparecerá automáticamente en la lista de dispositivos.<br /><br /><br /><br /></p> ";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@Supla/Help/es/iodevicehelp.html.twig";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@Supla/Help/es/iodevicehelp.html.twig", "/var/www/cloud/src/SuplaBundle/Resources/views/Help/es/iodevicehelp.html.twig");
+    }
+}

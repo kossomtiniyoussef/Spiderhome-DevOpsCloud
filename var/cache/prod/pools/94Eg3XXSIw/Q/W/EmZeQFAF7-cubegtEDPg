@@ -1,0 +1,34 @@
+<?php //SuplaBundle%255CEntity%255CMain%255CIODeviceChannelGroup%2524sceneOperations
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Mapping\\OneToMany'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\OneToMany')),
+        clone ($p['Symfony\\Component\\Serializer\\Annotation\\MaxDepth'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Serializer\\Annotation\\MaxDepth')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            'mappedBy' => [
+                'channelGroup',
+            ],
+            'targetEntity' => [
+                'SceneOperation',
+            ],
+            'cascade' => [
+                [
+                    'remove',
+                ],
+            ],
+        ],
+        'Symfony\\Component\\Serializer\\Annotation\\MaxDepth' => [
+            'maxDepth' => [
+                1 => 1,
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[1],
+    ],
+    []
+); }];

@@ -1,0 +1,3 @@
+<?php //SuplaBundle%255CController%255CApi%255CServerController%2523setSuplaServer
+
+return [PHP_INT_MAX, []];

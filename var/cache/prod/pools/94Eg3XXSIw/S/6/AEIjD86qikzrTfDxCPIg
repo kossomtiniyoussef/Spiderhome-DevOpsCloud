@@ -1,0 +1,50 @@
+<?php //SuplaBundle%255CController%255CApi%255CUserController%2523forgotPasswordAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['FOS\\RestBundle\\Controller\\Annotations\\Patch'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Patch')),
+        clone ($p['FOS\\RestBundle\\Controller\\Annotations\\Post'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Post')),
+        clone ($p['FOS\\RestBundle\\Controller\\Annotations\\Head'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Head')),
+        clone ($p['FOS\\RestBundle\\Controller\\Annotations\\Put'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Put')),
+        clone ($p['SuplaBundle\\EventListener\\UnavailableInMaintenance'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('SuplaBundle\\EventListener\\UnavailableInMaintenance')),
+    ],
+    null,
+    [
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                '/forgotten-password',
+                '/forgotten-password',
+                '/forgotten-password/{token}',
+                '/forgotten-password/{token}',
+            ],
+            'name' => [
+                'forgot_passwd_post',
+                'forgot_passwd_patch',
+                'forgot_passwd_head',
+                'forgot_passwd_put',
+            ],
+            'methods' => [
+                [
+                    'PATCH',
+                ],
+                [
+                    'POST',
+                ],
+                [
+                    'HEAD',
+                ],
+                [
+                    'PUT',
+                ],
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[1],
+        $o[2],
+        $o[3],
+        $o[4],
+    ],
+    []
+); }];

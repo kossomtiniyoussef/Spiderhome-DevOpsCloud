@@ -1,0 +1,26 @@
+<?php //SuplaBundle%255CController%255COAuth%255CAuthorizeOAuthController%2523removeTargetCloudAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Symfony\\Component\\Routing\\Annotation\\Route'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Routing\\Annotation\\Route')),
+        clone ($p['SuplaBundle\\EventListener\\UnavailableInMaintenance'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('SuplaBundle\\EventListener\\UnavailableInMaintenance')),
+    ],
+    null,
+    [
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                '/api/remove-target-cloud/{targetCloudId}/{token}',
+            ],
+            'methods' => [
+                [
+                    'DELETE',
+                ],
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[1],
+    ],
+    []
+); }];

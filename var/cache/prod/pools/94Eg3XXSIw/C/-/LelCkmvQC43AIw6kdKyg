@@ -1,0 +1,46 @@
+<?php //SuplaBundle%255CEntity%255CMain%255CClientApp%2524accessId
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Mapping\\ManyToOne'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\ManyToOne')),
+        clone ($p['Doctrine\\ORM\\Mapping\\JoinColumn'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\JoinColumn')),
+        clone ($p['Symfony\\Component\\Serializer\\Annotation\\Groups'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Serializer\\Annotation\\Groups')),
+        clone ($p['Symfony\\Component\\Serializer\\Annotation\\MaxDepth'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Serializer\\Annotation\\MaxDepth')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            'targetEntity' => [
+                'AccessID',
+            ],
+            'inversedBy' => [
+                'clientApps',
+            ],
+            'name' => [
+                1 => 'access_id',
+            ],
+            'onDelete' => [
+                1 => 'SET NULL',
+            ],
+        ],
+        'Symfony\\Component\\Serializer\\Annotation\\Groups' => [
+            'groups' => [
+                2 => [
+                    'clientApp.accessId',
+                ],
+            ],
+        ],
+        'Symfony\\Component\\Serializer\\Annotation\\MaxDepth' => [
+            'maxDepth' => [
+                3 => 1,
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[1],
+        $o[2],
+        $o[3],
+    ],
+    []
+); }];

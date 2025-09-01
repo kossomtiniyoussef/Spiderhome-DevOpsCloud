@@ -1,0 +1,324 @@
+<?php //SuplaBundle%255CController%255COAuth%255CBrokerTokenController%2523tokenAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['OpenApi\\Annotations\\Schema'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Schema')),
+        clone ($p['OpenApi\\Context'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Context')),
+        clone ($p['OpenApi\\Loggers\\DefaultLogger'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Loggers\\DefaultLogger')),
+        clone ($p['OpenApi\\Annotations\\Property'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Property')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Post'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Post')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\RequestBody'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\RequestBody')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\JsonContent'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\JsonContent')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Response'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Response')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\JsonContent'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['Symfony\\Component\\Routing\\Annotation\\Route'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Routing\\Annotation\\Route')),
+        clone $p['Symfony\\Component\\Routing\\Annotation\\Route'],
+        clone $p['Symfony\\Component\\Routing\\Annotation\\Route'],
+    ],
+    null,
+    [
+        'stdClass' => [
+            '_context' => [
+                $o[1],
+                3 => $o[4],
+                6 => $o[7],
+                9 => $o[10],
+                12 => $o[13],
+                15 => $o[16],
+                18 => $o[19],
+                21 => $o[22],
+                24 => $o[25],
+                27 => $o[28],
+                30 => $o[31],
+                33 => $o[34],
+                36 => $o[37],
+                39 => $o[40],
+                42 => $o[43],
+                45 => $o[46],
+                48 => $o[49],
+                51 => $o[52],
+            ],
+            'schema' => [
+                'AccessTokenRequestBody',
+            ],
+            'required' => [
+                [
+                    'grant_type',
+                    'client_id',
+                    'client_secret',
+                ],
+                24 => true,
+            ],
+            'properties' => [
+                [
+                    $o[3],
+                    $o[6],
+                    $o[9],
+                    $o[12],
+                    $o[15],
+                    $o[18],
+                ],
+                33 => [
+                    $o[36],
+                    $o[39],
+                    $o[42],
+                    $o[45],
+                    $o[48],
+                    $o[51],
+                ],
+            ],
+            'generated' => [
+                1 => true,
+                4 => true,
+                7 => true,
+                10 => true,
+                13 => true,
+                16 => true,
+                19 => true,
+                22 => true,
+                25 => true,
+                28 => true,
+                31 => true,
+                34 => true,
+                37 => true,
+                40 => true,
+                43 => true,
+                46 => true,
+                49 => true,
+                52 => true,
+            ],
+            'logger' => [
+                1 => $o[2],
+                4 => $o[5],
+                7 => $o[8],
+                10 => $o[11],
+                13 => $o[14],
+                16 => $o[17],
+                19 => $o[20],
+                22 => $o[23],
+                25 => $o[26],
+                28 => $o[29],
+                31 => $o[32],
+                34 => $o[35],
+                37 => $o[38],
+                40 => $o[41],
+                43 => $o[44],
+                46 => $o[47],
+                49 => $o[50],
+                52 => $o[53],
+            ],
+            'annotations' => [
+                1 => [
+                    $o[0],
+                ],
+                4 => [
+                    $o[3],
+                ],
+                7 => [
+                    $o[6],
+                ],
+                10 => [
+                    $o[9],
+                ],
+                13 => [
+                    $o[12],
+                ],
+                16 => [
+                    $o[15],
+                ],
+                19 => [
+                    $o[18],
+                ],
+                22 => [
+                    $o[21],
+                ],
+                25 => [
+                    $o[24],
+                ],
+                28 => [
+                    $o[27],
+                ],
+                31 => [
+                    $o[30],
+                ],
+                34 => [
+                    $o[33],
+                ],
+                37 => [
+                    $o[36],
+                ],
+                40 => [
+                    $o[39],
+                ],
+                43 => [
+                    $o[42],
+                ],
+                46 => [
+                    $o[45],
+                ],
+                49 => [
+                    $o[48],
+                ],
+                52 => [
+                    $o[51],
+                ],
+            ],
+            'type' => [
+                3 => 'string',
+                6 => 'string',
+                9 => 'string',
+                12 => 'string',
+                15 => 'string',
+                18 => 'string',
+                36 => 'string',
+                39 => 'integer',
+                42 => 'string',
+                45 => 'string',
+                48 => 'string',
+                51 => 'string',
+            ],
+            'enum' => [
+                3 => [
+                    'authorization_code',
+                    'refresh_token',
+                ],
+                42 => [
+                    'bearer',
+                ],
+            ],
+            'property' => [
+                3 => 'grant_type',
+                6 => 'client_id',
+                9 => 'client_secret',
+                12 => 'redirect_uri',
+                15 => 'code',
+                18 => 'refresh_token',
+                36 => 'access_token',
+                39 => 'expires_in',
+                42 => 'token_type',
+                45 => 'scope',
+                48 => 'refresh_token',
+                51 => 'target_url',
+            ],
+            'path' => [
+                21 => '/oauth/v2/token',
+            ],
+            'tags' => [
+                21 => [
+                    'OAuth',
+                ],
+            ],
+            'summary' => [
+                21 => 'Issues an access token based on authorization_code or refresh_token.',
+            ],
+            'operationId' => [
+                21 => 'issueAccessToken',
+            ],
+            'requestBody' => [
+                21 => $o[24],
+            ],
+            'responses' => [
+                21 => [
+                    $o[30],
+                ],
+            ],
+            'security' => [
+                21 => [],
+            ],
+            '_unmerged' => [
+                24 => [
+                    $o[27],
+                ],
+                30 => [
+                    $o[33],
+                ],
+            ],
+            'ref' => [
+                27 => '#/components/schemas/AccessTokenRequestBody',
+            ],
+            'response' => [
+                30 => '200',
+            ],
+            'description' => [
+                30 => 'Success',
+            ],
+        ],
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                54 => '/oauth/v2/token',
+                '/api/{version}/oauth/v2/token',
+                '/api/oauth/v2/token',
+            ],
+            'name' => [
+                54 => 'fos_oauth_server_token',
+            ],
+            'methods' => [
+                54 => [
+                    'GET',
+                    'POST',
+                ],
+                [
+                    'GET',
+                    'POST',
+                ],
+                [
+                    'GET',
+                    'POST',
+                ],
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[21],
+        $o[54],
+        $o[55],
+        $o[56],
+    ],
+    []
+); }];

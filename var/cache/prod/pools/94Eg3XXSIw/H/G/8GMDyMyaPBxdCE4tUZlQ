@@ -1,0 +1,104 @@
+<?php //SuplaBundle%255CController%255CApi%255CLocationController%2523postLocationAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['OpenApi\\Annotations\\Post'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Post')),
+        clone ($p['OpenApi\\Context'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Context')),
+        clone ($p['OpenApi\\Loggers\\DefaultLogger'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Loggers\\DefaultLogger')),
+        clone ($p['OpenApi\\Annotations\\Response'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Response')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\JsonContent'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\JsonContent')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['FOS\\RestBundle\\Controller\\Annotations\\Post'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Post')),
+        clone ($p['Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security')),
+        clone ($p['SuplaBundle\\EventListener\\UnavailableInMaintenance'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('SuplaBundle\\EventListener\\UnavailableInMaintenance')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            '_context' => [
+                $o[1],
+                3 => $o[4],
+                6 => $o[7],
+            ],
+            'path' => [
+                '/locations',
+            ],
+            'tags' => [
+                [
+                    'Locations',
+                ],
+            ],
+            'summary' => [
+                'Create a new location',
+            ],
+            'operationId' => [
+                'createLocation',
+            ],
+            'responses' => [
+                [
+                    $o[3],
+                ],
+            ],
+            'generated' => [
+                1 => true,
+                4 => true,
+                7 => true,
+            ],
+            'logger' => [
+                1 => $o[2],
+                4 => $o[5],
+                7 => $o[8],
+            ],
+            'annotations' => [
+                1 => [
+                    $o[0],
+                ],
+                4 => [
+                    $o[3],
+                ],
+                7 => [
+                    $o[6],
+                ],
+            ],
+            '_unmerged' => [
+                3 => [
+                    $o[6],
+                ],
+            ],
+            'response' => [
+                3 => '201',
+            ],
+            'description' => [
+                3 => 'Success',
+            ],
+            'ref' => [
+                6 => '#/components/schemas/Location',
+            ],
+        ],
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                9 => '/locations',
+            ],
+            'methods' => [
+                9 => [
+                    'POST',
+                ],
+            ],
+        ],
+        'Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security' => [
+            'expression' => [
+                10 => 'is_granted(\'ROLE_LOCATIONS_RW\')',
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[9],
+        $o[10],
+        $o[11],
+    ],
+    []
+); }];

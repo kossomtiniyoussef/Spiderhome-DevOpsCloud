@@ -1,0 +1,294 @@
+<?php //SuplaBundle%255CController%255CApi%255CReactionController%2523postChannelReactionsAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['OpenApi\\Annotations\\Post'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Post')),
+        clone ($p['OpenApi\\Context'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Context')),
+        clone ($p['OpenApi\\Loggers\\DefaultLogger'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Loggers\\DefaultLogger')),
+        clone ($p['OpenApi\\Annotations\\Parameter'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Parameter')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Schema'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Schema')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Parameter'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Schema'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Items'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Items')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\RequestBody'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\RequestBody')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\JsonContent'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\JsonContent')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Property'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Property')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Response'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Response')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\JsonContent'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security')),
+        clone ($p['FOS\\RestBundle\\Controller\\Annotations\\Post'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Post')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            '_context' => [
+                $o[1],
+                3 => $o[4],
+                6 => $o[7],
+                9 => $o[10],
+                12 => $o[13],
+                15 => $o[16],
+                18 => $o[19],
+                21 => $o[22],
+                24 => $o[25],
+                27 => $o[28],
+                30 => $o[31],
+                33 => $o[34],
+                36 => $o[37],
+                39 => $o[40],
+                42 => $o[43],
+                45 => $o[46],
+            ],
+            'path' => [
+                '/channels/{channel}/reactions',
+            ],
+            'tags' => [
+                [
+                    'Channels',
+                ],
+            ],
+            'summary' => [
+                'Create channel reaction',
+            ],
+            'operationId' => [
+                'createChannelReaction',
+            ],
+            'parameters' => [
+                [
+                    $o[3],
+                    $o[9],
+                ],
+            ],
+            'requestBody' => [
+                $o[18],
+            ],
+            'responses' => [
+                [
+                    $o[42],
+                ],
+            ],
+            'generated' => [
+                1 => true,
+                4 => true,
+                7 => true,
+                10 => true,
+                13 => true,
+                16 => true,
+                19 => true,
+                22 => true,
+                25 => true,
+                28 => true,
+                31 => true,
+                34 => true,
+                37 => true,
+                40 => true,
+                43 => true,
+                46 => true,
+            ],
+            'logger' => [
+                1 => $o[2],
+                4 => $o[5],
+                7 => $o[8],
+                10 => $o[11],
+                13 => $o[14],
+                16 => $o[17],
+                19 => $o[20],
+                22 => $o[23],
+                25 => $o[26],
+                28 => $o[29],
+                31 => $o[32],
+                34 => $o[35],
+                37 => $o[38],
+                40 => $o[41],
+                43 => $o[44],
+                46 => $o[47],
+            ],
+            'annotations' => [
+                1 => [
+                    $o[0],
+                ],
+                4 => [
+                    $o[3],
+                ],
+                7 => [
+                    $o[6],
+                ],
+                10 => [
+                    $o[9],
+                ],
+                13 => [
+                    $o[12],
+                ],
+                16 => [
+                    $o[15],
+                ],
+                19 => [
+                    $o[18],
+                ],
+                22 => [
+                    $o[21],
+                ],
+                25 => [
+                    $o[24],
+                ],
+                28 => [
+                    $o[27],
+                ],
+                31 => [
+                    $o[30],
+                ],
+                34 => [
+                    $o[33],
+                ],
+                37 => [
+                    $o[36],
+                ],
+                40 => [
+                    $o[39],
+                ],
+                43 => [
+                    $o[42],
+                ],
+                46 => [
+                    $o[45],
+                ],
+            ],
+            'name' => [
+                3 => 'channel',
+                9 => 'include',
+            ],
+            'in' => [
+                3 => 'path',
+                9 => 'query',
+            ],
+            'description' => [
+                3 => 'ID',
+                9 => 'List of extra fields to include in the response.',
+                42 => 'Success',
+            ],
+            'required' => [
+                3 => true,
+                9 => false,
+                18 => true,
+            ],
+            'schema' => [
+                3 => $o[6],
+                9 => $o[12],
+            ],
+            'type' => [
+                6 => 'integer',
+                12 => 'array',
+                15 => 'string',
+                24 => 'integer',
+                39 => 'boolean',
+            ],
+            'explode' => [
+                9 => false,
+            ],
+            'items' => [
+                12 => $o[15],
+            ],
+            'enum' => [
+                15 => [
+                    'subject',
+                    'owningChannel',
+                ],
+            ],
+            '_unmerged' => [
+                18 => [
+                    $o[21],
+                ],
+                42 => [
+                    $o[45],
+                ],
+            ],
+            'properties' => [
+                21 => [
+                    $o[24],
+                    $o[27],
+                    $o[30],
+                    $o[33],
+                    $o[36],
+                    $o[39],
+                ],
+            ],
+            'property' => [
+                24 => 'subjectId',
+                27 => 'subjectType',
+                30 => 'actionId',
+                33 => 'actionParam',
+                36 => 'trigger',
+                39 => 'enabled',
+            ],
+            'ref' => [
+                27 => '#/components/schemas/ActionableSubjectTypeNames',
+                30 => '#/components/schemas/ChannelFunctionActionIds',
+                33 => '#/components/schemas/ChannelActionParams',
+                36 => '#/components/schemas/ReactionTrigger',
+                45 => '#/components/schemas/Reaction',
+            ],
+            'nullable' => [
+                33 => true,
+            ],
+            'response' => [
+                42 => '200',
+            ],
+        ],
+        'Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security' => [
+            'expression' => [
+                48 => 'channel.belongsToUser(user) and is_granted(\'ROLE_CHANNELS_RW\')',
+            ],
+        ],
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                49 => '/channels/{channel}/reactions',
+            ],
+            'methods' => [
+                49 => [
+                    'POST',
+                ],
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[48],
+        $o[49],
+    ],
+    []
+); }];

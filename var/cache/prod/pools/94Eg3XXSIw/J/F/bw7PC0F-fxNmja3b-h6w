@@ -1,0 +1,191 @@
+<?php //SuplaBundle%255CController%255CApi%255CLocationController%2523getLocationAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['OpenApi\\Annotations\\Get'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Get')),
+        clone ($p['OpenApi\\Context'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Context')),
+        clone ($p['OpenApi\\Loggers\\DefaultLogger'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Loggers\\DefaultLogger')),
+        clone ($p['OpenApi\\Annotations\\Parameter'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Parameter')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Schema'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Schema')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Parameter'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Schema'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Items'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Items')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Response'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Response')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\JsonContent'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\JsonContent')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['FOS\\RestBundle\\Controller\\Annotations\\Get'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Get')),
+        clone ($p['Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            '_context' => [
+                $o[1],
+                3 => $o[4],
+                6 => $o[7],
+                9 => $o[10],
+                12 => $o[13],
+                15 => $o[16],
+                18 => $o[19],
+                21 => $o[22],
+            ],
+            'path' => [
+                '/locations/{id}',
+            ],
+            'tags' => [
+                [
+                    'Locations',
+                ],
+            ],
+            'summary' => [
+                'Get location by ID',
+            ],
+            'operationId' => [
+                'getLocation',
+            ],
+            'parameters' => [
+                [
+                    $o[3],
+                    $o[9],
+                ],
+            ],
+            'responses' => [
+                [
+                    $o[18],
+                ],
+            ],
+            'generated' => [
+                1 => true,
+                4 => true,
+                7 => true,
+                10 => true,
+                13 => true,
+                16 => true,
+                19 => true,
+                22 => true,
+            ],
+            'logger' => [
+                1 => $o[2],
+                4 => $o[5],
+                7 => $o[8],
+                10 => $o[11],
+                13 => $o[14],
+                16 => $o[17],
+                19 => $o[20],
+                22 => $o[23],
+            ],
+            'annotations' => [
+                1 => [
+                    $o[0],
+                ],
+                4 => [
+                    $o[3],
+                ],
+                7 => [
+                    $o[6],
+                ],
+                10 => [
+                    $o[9],
+                ],
+                13 => [
+                    $o[12],
+                ],
+                16 => [
+                    $o[15],
+                ],
+                19 => [
+                    $o[18],
+                ],
+                22 => [
+                    $o[21],
+                ],
+            ],
+            'name' => [
+                3 => 'id',
+                9 => 'include',
+            ],
+            'in' => [
+                3 => 'path',
+                9 => 'query',
+            ],
+            'description' => [
+                3 => 'ID',
+                9 => 'List of extra fields to include in the response.',
+                18 => 'Success',
+            ],
+            'required' => [
+                3 => true,
+                9 => false,
+            ],
+            'schema' => [
+                3 => $o[6],
+                9 => $o[12],
+            ],
+            'type' => [
+                6 => 'integer',
+                12 => 'array',
+                15 => 'string',
+            ],
+            'explode' => [
+                9 => false,
+            ],
+            'items' => [
+                12 => $o[15],
+            ],
+            'enum' => [
+                15 => [
+                    'channels',
+                    'iodevices',
+                    'accessids',
+                    'channelGroups',
+                    'password',
+                ],
+            ],
+            '_unmerged' => [
+                18 => [
+                    $o[21],
+                ],
+            ],
+            'response' => [
+                18 => '200',
+            ],
+            'ref' => [
+                21 => '#/components/schemas/Location',
+            ],
+        ],
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                24 => '/locations/{location}',
+            ],
+            'methods' => [
+                24 => [
+                    'GET',
+                ],
+            ],
+        ],
+        'Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security' => [
+            'expression' => [
+                25 => 'location.belongsToUser(user) and is_granted(\'ROLE_LOCATIONS_R\') and is_granted(\'accessIdContains\', location)',
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[24],
+        $o[25],
+    ],
+    []
+); }];

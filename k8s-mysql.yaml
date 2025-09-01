@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: supla-db
+spec:
+  selector:
+    matchLabels:
+      app: supla-db
+  template:
+    metadata:
+      labels:
+        app: supla-db
+    spec:
+      containers:
+      - name: mysql
+        image: mysql:5.7.20
+        env:
+        - name: MYSQL_ROOT_PASSWORD
+          value: "pass"
+        - name: MYSQL_DATABASE
+          value: "supla"
+        - name: MYSQL_USER
+          value: "supla"
+        - name: MYSQL_PASSWORD
+          value: "pass"
+        volumeMounts:
+        - name: mysql-data
+          mountPath: /var/lib/mysql
+      volumes:
+      - name: mysql-data
+        persistentVolumeClaim:
+          claimName: mysql-pvc
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: supla-db
+spec:
+  ports:
+    - port: 3306
+      targetPort: 3306
+  selector:
+    app: supla-db

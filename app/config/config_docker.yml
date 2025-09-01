@@ -1,0 +1,20 @@
+
+supla:
+  accounts_registration_enabled: true
+  measurement_logs_retention:
+    em_voltage_aberrations: 1000
+    em_voltage: 1000
+    em_current: 1000
+    em_power_active: 1000
+  mqtt_broker:
+    enabled: false
+    host: ~
+    integrated_auth: false
+    protocol: mqtt
+    port: 8883
+    tls: true
+    username: ''
+    password: ''
+parameters:
+  supla_protocol: https
+

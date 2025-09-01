@@ -1,0 +1,55 @@
+<?php //SuplaBundle%255CEntity%255CMain%255CUser
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Mapping\\Entity'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Entity')),
+        clone ($p['Symfony\\Bridge\\Doctrine\\Validator\\Constraints\\UniqueEntity'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Bridge\\Doctrine\\Validator\\Constraints\\UniqueEntity')),
+        clone ($p['Doctrine\\ORM\\Mapping\\Table'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Table')),
+        clone ($p['Doctrine\\ORM\\Mapping\\Index'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Index')),
+        clone $p['Doctrine\\ORM\\Mapping\\Index'],
+    ],
+    null,
+    [
+        'stdClass' => [
+            'repositoryClass' => [
+                'SuplaBundle\\Repository\\UserRepository',
+            ],
+            'groups' => [
+                1 => [
+                    'Default',
+                ],
+            ],
+            'message' => [
+                1 => 'Email already exists',
+            ],
+            'fields' => [
+                1 => 'email',
+            ],
+            'name' => [
+                2 => 'supla_user',
+                'client_reg_enabled_idx',
+                'iodevice_reg_enabled_idx',
+            ],
+            'indexes' => [
+                2 => [
+                    $o[3],
+                    $o[4],
+                ],
+            ],
+            'columns' => [
+                3 => [
+                    'client_reg_enabled',
+                ],
+                [
+                    'iodevice_reg_enabled',
+                ],
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[1],
+        $o[2],
+    ],
+    []
+); }];

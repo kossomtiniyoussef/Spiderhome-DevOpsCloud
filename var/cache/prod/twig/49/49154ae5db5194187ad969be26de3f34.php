@@ -1,0 +1,70 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @Supla/Help/pl/aidlisthelp.html.twig */
+class __TwigTemplate_5d447ae660788bffbe80d88bb1ad43fd extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<h1>Identyfikatory Dostępu</h1>
+
+<p><strong>Identyfikator Dostępu</strong> stanowi swego rodzaju klucz umożliwiający uzyskanie dostępu do systemu przez urządzenia klienckie (smartfony/tablety). <br /><br />Użytkownik posługujący się danym identyfikatorem będzie miał dostęp do wszystkich przypisanych lokalizacji, które w danym momencie są aktywne, a co za tym idzie do wszystkich urządzeń wejścia/wyjścia pracujących w obrębie powiązanych lokalizacji. Polityka nadawania identyfikatorów i łączenia ich z lokalizacjami zależna jest wyłącznie od Ciebie. Możesz utworzyć identyfikator dla pojedynczych użytkowników lub całych grup. W celu łatwiejszego  rozróżnienia przeznaczenia identyfikatora, dla każdego z nich wprowadź podpis. Przykładowo „Dzieci”, „Rodzice”, „Pracownicy”,  „Zarząd”, „Jan Nowak”. <br /><br /><strong>Zmiana hasła wymaga ponownego wprowadzenia nowego hasła we wszystkich urządzeniach klienckich korzystających z modyfikowanego identyfikatora dostępu. </strong><br /><br />Wyłączenie Identyfikatora Dostępu skutkuje natychmiastowym  odłączeniem wszystkich urządzeń podłączonych do systemu przez ten identyfikator. Wyłączony identyfikator może być w każdym momencie ponownie włączony.<br /><br />
+Przypisanie lub odłączenie lokalizacji  do identyfikatora dostępu jak i zmiana ustawień automatycznie wpływa na zawartość i ustawienia aplikacji klienckich zainstalowanych w smartfonach i tabletach.<br /><br /><br /><br /></p>
+";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@Supla/Help/pl/aidlisthelp.html.twig";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@Supla/Help/pl/aidlisthelp.html.twig", "/var/www/cloud/src/SuplaBundle/Resources/views/Help/pl/aidlisthelp.html.twig");
+    }
+}

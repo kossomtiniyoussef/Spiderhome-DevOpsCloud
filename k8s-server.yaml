@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: supla-server
+spec:
+  selector:
+    matchLabels:
+      app: supla-server
+  template:
+    metadata:
+      labels:
+        app: supla-server
+    spec:
+      containers:
+      - name: supla-server
+        image: supla/supla-server
+        envFrom:
+        - configMapRef:
+            name: supla-env
+        ports:
+        - containerPort: 2015
+        - containerPort: 2016
+        volumeMounts:
+        - name: ssl-server
+          mountPath: /etc/supla-server/ssl
+      volumes:
+      - name: ssl-server
+        hostPath:
+          path: /ssl/server
+          type: Directory
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: supla-server
+spec:
+  type: NodePort
+  ports:
+    - name: tcp2015
+      port: 2015
+      targetPort: 2015
+      nodePort: 32017
+    - name: tcp2016
+      port: 2016
+      targetPort: 2016
+      nodePort: 32018
+  selector:
+    app: supla-server

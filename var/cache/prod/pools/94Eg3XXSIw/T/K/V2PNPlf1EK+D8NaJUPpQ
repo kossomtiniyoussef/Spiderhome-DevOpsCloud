@@ -1,0 +1,3 @@
+<?php //SuplaBundle%255CController%255CApi%255CChannelGroupController%2523getDefaultAllowedSerializationGroups
+
+return [PHP_INT_MAX, []];

@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: supla-env
+
+data:
+  DB_PASSWORD: "pass"
+  VOLUME_DATA: "/var"
+  COMPOSE_PROJECT_NAME: "spiderhome"
+  MYSQL_DATABASE: "supla"
+  MYSQL_USER: "supla"
+  MYSQL_PASSWORD: "pass"

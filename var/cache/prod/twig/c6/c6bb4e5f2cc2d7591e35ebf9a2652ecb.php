@@ -1,0 +1,89 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @web/assets/img/functions/930-closed.svg */
+class __TwigTemplate_cb0733aa58054d205522b7db1a0c4b4d extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<svg width=\"512\" height=\"512\" viewBox=\"0 0 512 512\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">
+    <path fill-rule=\"evenodd\" clip-rule=\"evenodd\"
+          d=\"M246 60C246 52.268 252.268 46 260 46H472C479.732 46 486 52.268 486 60V492C486 499.732 479.732 506 472 506H260C252.268 506 246 499.732 246 492V60ZM266 66V486H466V66H266Z\"
+          fill=\"#282828\"/>
+    <path fill-rule=\"evenodd\" clip-rule=\"evenodd\"
+          d=\"M26 60C26 52.268 32.268 46 40 46H252C259.732 46 266 52.268 266 60V492C266 499.732 259.732 506 252 506H40C32.268 506 26 499.732 26 492V60ZM46 66V486H246V66H46Z\"
+          fill=\"#282828\"/>
+    <path fill-rule=\"evenodd\" clip-rule=\"evenodd\"
+          d=\"M6 16C6 10.4772 10.4772 6 16 6H496C501.523 6 506 10.4772 506 16V56C506 61.5228 501.523 66 496 66H16C10.4772 66 6 61.5228 6 56V16ZM26 26V46H486V26H26Z\"
+          fill=\"#00D151\"/>
+    <path fill-rule=\"evenodd\" clip-rule=\"evenodd\"
+          d=\"M110 286C115.523 286 120 290.477 120 296V496C120 501.523 115.523 506 110 506C104.477 506 100 501.523 100 496V296C100 290.477 104.477 286 110 286Z\"
+          fill=\"#282828\"/>
+    <path fill-rule=\"evenodd\" clip-rule=\"evenodd\"
+          d=\"M182 286C187.523 286 192 290.477 192 296V496C192 501.523 187.523 506 182 506C176.477 506 172 501.523 172 496V296C172 290.477 176.477 286 182 286Z\"
+          fill=\"#282828\"/>
+    <path fill-rule=\"evenodd\" clip-rule=\"evenodd\"
+          d=\"M330 286C335.523 286 340 290.477 340 296V496C340 501.523 335.523 506 330 506C324.477 506 320 501.523 320 496V296C320 290.477 324.477 286 330 286Z\"
+          fill=\"#282828\"/>
+    <path fill-rule=\"evenodd\" clip-rule=\"evenodd\"
+          d=\"M402 286C407.523 286 412 290.477 412 296V496C412 501.523 407.523 506 402 506C396.477 506 392 501.523 392 496V296C392 290.477 396.477 286 402 286Z\"
+          fill=\"#282828\"/>
+</svg>
+";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@web/assets/img/functions/930-closed.svg";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@web/assets/img/functions/930-closed.svg", "/var/www/cloud/web/assets/img/functions/930-closed.svg");
+    }
+}

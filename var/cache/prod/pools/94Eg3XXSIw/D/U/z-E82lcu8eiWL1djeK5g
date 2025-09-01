@@ -1,0 +1,72 @@
+<?php //SuplaBundle%255CEntity%255CMain%255CIODeviceChannel
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Mapping\\Entity'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Entity')),
+        clone ($p['Doctrine\\ORM\\Mapping\\EntityListeners'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\EntityListeners')),
+        clone ($p['Doctrine\\ORM\\Mapping\\Table'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Table')),
+        clone ($p['Doctrine\\ORM\\Mapping\\Index'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Index')),
+        clone $p['Doctrine\\ORM\\Mapping\\Index'],
+        clone $p['Doctrine\\ORM\\Mapping\\Index'],
+        clone $p['Doctrine\\ORM\\Mapping\\Index'],
+        clone ($p['Doctrine\\ORM\\Mapping\\UniqueConstraint'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\UniqueConstraint')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            'repositoryClass' => [
+                'SuplaBundle\\Repository\\IODeviceChannelRepository',
+            ],
+            'value' => [
+                1 => [
+                    'SuplaBundle\\Entity\\Main\\Listeners\\IODeviceChannelEntityListener',
+                ],
+            ],
+            'name' => [
+                2 => 'supla_dev_channel',
+                'supla_dev_channel_param1_idx',
+                'supla_dev_channel_param2_idx',
+                'supla_dev_channel_param3_idx',
+                'supla_dev_channel_param4_idx',
+                'UNIQUE_CHANNEL',
+            ],
+            'indexes' => [
+                2 => [
+                    $o[3],
+                    $o[4],
+                    $o[5],
+                    $o[6],
+                ],
+            ],
+            'uniqueConstraints' => [
+                2 => [
+                    $o[7],
+                ],
+            ],
+            'columns' => [
+                3 => [
+                    'param1',
+                ],
+                [
+                    'param2',
+                ],
+                [
+                    'param3',
+                ],
+                [
+                    'param4',
+                ],
+                [
+                    'iodevice_id',
+                    'channel_number',
+                ],
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[1],
+        $o[2],
+    ],
+    []
+); }];

@@ -1,0 +1,43 @@
+<?php //SuplaBundle%255CController%255CApi%255COAuthController%2523deletePersonalTokenAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['FOS\\RestBundle\\Controller\\Annotations\\Delete'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Delete')),
+        clone $p['FOS\\RestBundle\\Controller\\Annotations\\Delete'],
+        clone ($p['Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security')),
+        clone ($p['SuplaBundle\\EventListener\\UnavailableInMaintenance'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('SuplaBundle\\EventListener\\UnavailableInMaintenance')),
+    ],
+    null,
+    [
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                '/oauth-personal-tokens/{accessToken}',
+                '/access-tokens/{accessToken}',
+            ],
+            'name' => [
+                'delete_personal_token',
+                'delete_access_token',
+            ],
+            'methods' => [
+                [
+                    'DELETE',
+                ],
+                [
+                    'DELETE',
+                ],
+            ],
+        ],
+        'Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security' => [
+            'expression' => [
+                2 => 'accessToken.belongsToUser(user) and is_granted(\'ROLE_WEBAPP\')',
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[1],
+        $o[2],
+        $o[3],
+    ],
+    []
+); }];

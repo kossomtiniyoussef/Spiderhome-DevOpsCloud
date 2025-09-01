@@ -1,0 +1,17 @@
+<?php //SuplaBundle%255CEntity%255CMain%255CListeners%255CValueBasedTriggerEntityListener%2523notifySuplaServer
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Mapping\\PostPersist'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\PostPersist')),
+        clone ($p['Doctrine\\ORM\\Mapping\\PostRemove'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\PostRemove')),
+        clone ($p['Doctrine\\ORM\\Mapping\\PostUpdate'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\PostUpdate')),
+    ],
+    null,
+    [],
+    [
+        $o[0],
+        $o[1],
+        $o[2],
+    ],
+    []
+); }];

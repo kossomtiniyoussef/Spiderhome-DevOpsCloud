@@ -1,0 +1,24 @@
+
+parameters:
+  database_driver: pdo_mysql
+  database_host: spiderhome-db
+  database_port: null
+  database_name: supla
+  database_user: supla
+  database_password: pass
+  mailer_dsn: null://null
+  mailer_from: ~
+  admin_email: ~
+  supla_server: spider-home.local
+  supla_require_regulations_acceptance: false
+  supla_require_cookie_policy_acceptance: false
+  brute_force_auth_prevention_enabled: true
+  recaptcha_enabled: false
+  recaptcha_site_key: ~
+  recaptcha_secret: ~
+  locale: en
+  secret: CHANGE_SECRET_BEFORE_FIRST_LAUNCH
+  cors_allow_origin_regex:
+    - supla2.+
+    - localhost.+
+

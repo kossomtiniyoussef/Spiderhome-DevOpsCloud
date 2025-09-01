@@ -1,0 +1,28 @@
+<?php //SuplaBundle%255CEntity%255CMeasurementLogs%255CThermostatLogItem%2524presetTemperature
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (\Symfony\Component\VarExporter\Internal\Registry::$prototypes['Doctrine\\ORM\\Mapping\\Column'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\Column')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            'name' => [
+                'preset_temperature',
+            ],
+            'type' => [
+                'decimal',
+            ],
+            'precision' => [
+                5,
+            ],
+            'scale' => [
+                2,
+            ],
+        ],
+    ],
+    [
+        $o[0],
+    ],
+    []
+); }];

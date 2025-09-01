@@ -1,0 +1,288 @@
+<?php //SuplaBundle%255CController%255CApi%255CUserIconController%2523postIconAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['OpenApi\\Annotations\\Post'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Post')),
+        clone ($p['OpenApi\\Context'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Context')),
+        clone ($p['OpenApi\\Loggers\\DefaultLogger'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Loggers\\DefaultLogger')),
+        clone ($p['OpenApi\\Annotations\\RequestBody'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\RequestBody')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\MediaType'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\MediaType')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Schema'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Schema')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Property'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Property')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Response'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Response')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\JsonContent'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\JsonContent')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security')),
+        clone ($p['FOS\\RestBundle\\Controller\\Annotations\\Post'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Post')),
+        clone ($p['SuplaBundle\\EventListener\\UnavailableInMaintenance'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('SuplaBundle\\EventListener\\UnavailableInMaintenance')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            '_context' => [
+                $o[1],
+                3 => $o[4],
+                6 => $o[7],
+                9 => $o[10],
+                12 => $o[13],
+                15 => $o[16],
+                18 => $o[19],
+                21 => $o[22],
+                24 => $o[25],
+                27 => $o[28],
+                30 => $o[31],
+                33 => $o[34],
+                36 => $o[37],
+                39 => $o[40],
+                42 => $o[43],
+                45 => $o[46],
+            ],
+            'path' => [
+                '/user-icons',
+            ],
+            'tags' => [
+                [
+                    'User Icons',
+                ],
+            ],
+            'summary' => [
+                'Create a new User Icon',
+            ],
+            'operationId' => [
+                'createUserIcon',
+            ],
+            'requestBody' => [
+                $o[3],
+            ],
+            'responses' => [
+                [
+                    $o[42],
+                ],
+            ],
+            'generated' => [
+                1 => true,
+                4 => true,
+                7 => true,
+                10 => true,
+                13 => true,
+                16 => true,
+                19 => true,
+                22 => true,
+                25 => true,
+                28 => true,
+                31 => true,
+                34 => true,
+                37 => true,
+                40 => true,
+                43 => true,
+                46 => true,
+            ],
+            'logger' => [
+                1 => $o[2],
+                4 => $o[5],
+                7 => $o[8],
+                10 => $o[11],
+                13 => $o[14],
+                16 => $o[17],
+                19 => $o[20],
+                22 => $o[23],
+                25 => $o[26],
+                28 => $o[29],
+                31 => $o[32],
+                34 => $o[35],
+                37 => $o[38],
+                40 => $o[41],
+                43 => $o[44],
+                46 => $o[47],
+            ],
+            'annotations' => [
+                1 => [
+                    $o[0],
+                ],
+                4 => [
+                    $o[3],
+                ],
+                7 => [
+                    $o[6],
+                ],
+                10 => [
+                    $o[9],
+                ],
+                13 => [
+                    $o[12],
+                ],
+                16 => [
+                    $o[15],
+                ],
+                19 => [
+                    $o[18],
+                ],
+                22 => [
+                    $o[21],
+                ],
+                25 => [
+                    $o[24],
+                ],
+                28 => [
+                    $o[27],
+                ],
+                31 => [
+                    $o[30],
+                ],
+                34 => [
+                    $o[33],
+                ],
+                37 => [
+                    $o[36],
+                ],
+                40 => [
+                    $o[39],
+                ],
+                43 => [
+                    $o[42],
+                ],
+                46 => [
+                    $o[45],
+                ],
+            ],
+            'description' => [
+                3 => 'Multipart request with files to save as a new icon. The number of images required to be sent with the request is determined by the chosen function identifier (it must match the `function.possibleVisualStates` count). Each image represents the respective visual state from `function.possibleVisualStates` array.',
+                15 => 'ID of an existing user icon to replace with these new files. Optional.',
+                42 => 'Success',
+            ],
+            'required' => [
+                3 => true,
+            ],
+            'content' => [
+                3 => [
+                    $o[6],
+                ],
+            ],
+            'mediaType' => [
+                6 => 'multipart/form-data',
+            ],
+            'schema' => [
+                6 => $o[9],
+            ],
+            'properties' => [
+                9 => [
+                    $o[12],
+                    $o[15],
+                    $o[18],
+                    $o[21],
+                    $o[24],
+                    $o[27],
+                    $o[30],
+                    $o[33],
+                    $o[36],
+                    $o[39],
+                ],
+            ],
+            'ref' => [
+                12 => '#/components/schemas/ChannelFunctionEnumNames',
+                45 => '#/components/schemas/UserIcon',
+            ],
+            'property' => [
+                12 => 'function',
+                15 => 'sourceIcon',
+                18 => 'image1',
+                21 => 'image2',
+                24 => 'image3',
+                27 => 'image4',
+                30 => 'imageDark1',
+                33 => 'imageDark2',
+                36 => 'imageDark3',
+                39 => 'imageDark4',
+            ],
+            'type' => [
+                15 => 'integer',
+                18 => 'string',
+                21 => 'string',
+                24 => 'string',
+                27 => 'string',
+                30 => 'string',
+                33 => 'string',
+                36 => 'string',
+                39 => 'string',
+            ],
+            'format' => [
+                18 => 'binary',
+                21 => 'binary',
+                24 => 'binary',
+                27 => 'binary',
+                30 => 'binary',
+                33 => 'binary',
+                36 => 'binary',
+                39 => 'binary',
+            ],
+            '_unmerged' => [
+                42 => [
+                    $o[45],
+                ],
+            ],
+            'response' => [
+                42 => '201',
+            ],
+        ],
+        'Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security' => [
+            'expression' => [
+                48 => 'is_granted(\'ROLE_CHANNELS_RW\')',
+            ],
+        ],
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                49 => '/user-icons',
+            ],
+            'methods' => [
+                49 => [
+                    'POST',
+                ],
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[48],
+        $o[49],
+        $o[50],
+    ],
+    []
+); }];

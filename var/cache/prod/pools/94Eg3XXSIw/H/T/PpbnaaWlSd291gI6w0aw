@@ -1,0 +1,27 @@
+<?php //SuplaBundle%255CEntity%255CMain%255CIODeviceChannel%2524channelGroups
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (\Symfony\Component\VarExporter\Internal\Registry::$prototypes['Doctrine\\ORM\\Mapping\\ManyToMany'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Mapping\\ManyToMany')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            'targetEntity' => [
+                'IODeviceChannelGroup',
+            ],
+            'mappedBy' => [
+                'channels',
+            ],
+            'cascade' => [
+                [
+                    'persist',
+                ],
+            ],
+        ],
+    ],
+    [
+        $o[0],
+    ],
+    []
+); }];

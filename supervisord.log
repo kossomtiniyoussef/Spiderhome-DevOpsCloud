@@ -1,0 +1,6 @@
+2025-03-28 09:51:27,730 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-03-28 09:51:27,733 INFO supervisord started with pid 1
+2025-03-28 09:51:28,739 INFO spawned: 'apache' with pid 88
+2025-03-28 09:51:28,745 INFO spawned: 'cron' with pid 89
+2025-03-28 09:51:29,909 INFO success: apache entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-03-28 09:51:29,910 INFO success: cron entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)

@@ -1,0 +1,254 @@
+<?php //SuplaBundle%255CController%255CApi%255CChannelController%2523patchChannelAction
+
+return [PHP_INT_MAX, static function () { return \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['OpenApi\\Annotations\\Patch'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Patch')),
+        clone ($p['OpenApi\\Context'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Context')),
+        clone ($p['OpenApi\\Loggers\\DefaultLogger'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Loggers\\DefaultLogger')),
+        clone ($p['OpenApi\\Annotations\\Parameter'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Parameter')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Schema'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Schema')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\RequestBody'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\RequestBody')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\JsonContent'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\JsonContent')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Schema'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Property'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Property')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Schema'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['OpenApi\\Annotations\\Response'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('OpenApi\\Annotations\\Response')),
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Response'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\JsonContent'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone $p['OpenApi\\Annotations\\Property'],
+        clone $p['OpenApi\\Context'],
+        clone $p['OpenApi\\Loggers\\DefaultLogger'],
+        clone ($p['FOS\\RestBundle\\Controller\\Annotations\\Patch'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('FOS\\RestBundle\\Controller\\Annotations\\Patch')),
+        clone ($p['Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security')),
+    ],
+    null,
+    [
+        'stdClass' => [
+            '_context' => [
+                $o[1],
+                3 => $o[4],
+                6 => $o[7],
+                9 => $o[10],
+                12 => $o[13],
+                15 => $o[16],
+                18 => $o[19],
+                21 => $o[22],
+                24 => $o[25],
+                27 => $o[28],
+                30 => $o[31],
+                33 => $o[34],
+                36 => $o[37],
+            ],
+            'path' => [
+                '/channels/{id}',
+            ],
+            'tags' => [
+                [
+                    'Channels',
+                ],
+            ],
+            'operationId' => [
+                'executeAction',
+            ],
+            'parameters' => [
+                [
+                    $o[3],
+                ],
+            ],
+            'requestBody' => [
+                $o[9],
+            ],
+            'responses' => [
+                [
+                    $o[24],
+                    $o[27],
+                ],
+            ],
+            'generated' => [
+                1 => true,
+                4 => true,
+                7 => true,
+                10 => true,
+                13 => true,
+                16 => true,
+                19 => true,
+                22 => true,
+                25 => true,
+                28 => true,
+                31 => true,
+                34 => true,
+                37 => true,
+            ],
+            'logger' => [
+                1 => $o[2],
+                4 => $o[5],
+                7 => $o[8],
+                10 => $o[11],
+                13 => $o[14],
+                16 => $o[17],
+                19 => $o[20],
+                22 => $o[23],
+                25 => $o[26],
+                28 => $o[29],
+                31 => $o[32],
+                34 => $o[35],
+                37 => $o[38],
+            ],
+            'annotations' => [
+                1 => [
+                    $o[0],
+                ],
+                4 => [
+                    $o[3],
+                ],
+                7 => [
+                    $o[6],
+                ],
+                10 => [
+                    $o[9],
+                ],
+                13 => [
+                    $o[12],
+                ],
+                16 => [
+                    $o[15],
+                ],
+                19 => [
+                    $o[18],
+                ],
+                22 => [
+                    $o[21],
+                ],
+                25 => [
+                    $o[24],
+                ],
+                28 => [
+                    $o[27],
+                ],
+                31 => [
+                    $o[30],
+                ],
+                34 => [
+                    $o[33],
+                ],
+                37 => [
+                    $o[36],
+                ],
+            ],
+            'name' => [
+                3 => 'id',
+            ],
+            'in' => [
+                3 => 'path',
+            ],
+            'description' => [
+                3 => 'ID',
+                12 => 'Defines an action to execute on channel. The `action` key is always required. The rest of the keys are params depending on the chosen action.',
+                24 => 'Action has been committed.',
+                27 => 'Invalid request',
+            ],
+            'required' => [
+                3 => true,
+                9 => true,
+            ],
+            'schema' => [
+                3 => $o[6],
+            ],
+            'type' => [
+                6 => 'integer',
+                33 => 'integer',
+                36 => 'string',
+            ],
+            '_unmerged' => [
+                9 => [
+                    $o[12],
+                ],
+                27 => [
+                    $o[30],
+                ],
+            ],
+            'externalDocs' => [
+                12 => [
+                    'description' => 'Github Wiki',
+                    'url' => 'https://github.com/SUPLA/supla-cloud/wiki/Channel-Actions',
+                ],
+            ],
+            'allOf' => [
+                12 => [
+                    $o[15],
+                    $o[21],
+                ],
+            ],
+            'properties' => [
+                15 => [
+                    $o[18],
+                ],
+                30 => [
+                    $o[33],
+                    $o[36],
+                ],
+            ],
+            'ref' => [
+                18 => '#/components/schemas/ChannelFunctionActionEnumNames',
+                21 => '#/components/schemas/ChannelActionParams',
+            ],
+            'property' => [
+                18 => 'action',
+                33 => 'status',
+                36 => 'message',
+            ],
+            'response' => [
+                24 => '202',
+                27 => '400',
+            ],
+            'example' => [
+                33 => '400',
+                36 => 'Cannot execute requested action on this channel.',
+            ],
+        ],
+        'Symfony\\Component\\Routing\\Annotation\\Route' => [
+            'path' => [
+                39 => '/channels/{channel}',
+            ],
+            'methods' => [
+                39 => [
+                    'PATCH',
+                ],
+            ],
+        ],
+        'Sensio\\Bundle\\FrameworkExtraBundle\\Configuration\\Security' => [
+            'expression' => [
+                40 => 'channel.belongsToUser(user) and is_granted(\'ROLE_CHANNELS_EA\') and is_granted(\'accessIdContains\', channel)',
+            ],
+        ],
+    ],
+    [
+        $o[0],
+        $o[39],
+        $o[40],
+    ],
+    []
+); }];
